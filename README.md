@@ -2,6 +2,8 @@
 
 # The Owl's Files — وكيل ذكاء اصطناعي | AI agent
 
+**كل المشاريع مفتوحة المصدر في فهرس واحد:** https://owlsfiles-ai.github.io/ — مُتقِن لمباراة التعليم، مِعمار CAD، خطوط عربية، أدوات Ventoy والأمن.
+
 <!-- downloads:start -->
 ## ⬇️ التحميل | Download
 
